@@ -21,9 +21,9 @@ versions.check(minimum_bazel_version = "0.26.0")
 # This statement defines the @com_google_protobuf repo.
 http_archive(
     name = "com_google_protobuf",
-    sha256 = "7cd04978f70837b6b325cc20dd3f5e9d11eb19443661e05920af56124a9dea93",
-    strip_prefix = "protobuf-cc938ea39a9a4b79de981f87d60cdf00085239f3",
-    url = "https://github.com/google/protobuf/archive/cc938ea39a9a4b79de981f87d60cdf00085239f3.tar.gz",
+    sha256 = "59cd8f5b3e748fd355413ffd95b2424a2d853820269d11c4d350dba8264d94e9",
+    strip_prefix = "protobuf-bad8e61c88a86433bec702134b3e05702b14ff14",
+    url = "https://github.com/google/protobuf/archive/bad8e61c88a86433bec702134b3e05702b14ff14.tar.gz",
 )
 
 load("@bazel_tools//tools/build_defs/repo:http.bzl", "http_archive")
